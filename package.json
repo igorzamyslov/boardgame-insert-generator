@@ -1,6 +1,6 @@
 {
   "name": "insert-generator",
-  "version": "0.32.19",
+  "version": "0.32.20",
   "private": true,
   "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
@@ -55,7 +55,7 @@
     "vitest": "^5.1.2"
   },
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.14.0"
   },
   "lint-staged": {
     "*.{js,mjs,cjs,ts,tsx}": [
