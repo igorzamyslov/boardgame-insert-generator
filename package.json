@@ -1,6 +1,6 @@
 {
   "name": "insert-generator",
-  "version": "0.32.24",
+  "version": "0.32.25",
   "private": true,
   "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
@@ -27,7 +27,7 @@
     "@preact/signals": "^2.11.4",
     "fflate": "^0.8.3",
     "manifold-3d": "^3.5.4",
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "three": "^0.187.0"
   },
   "devDependencies": {
