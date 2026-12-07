@@ -1,6 +1,6 @@
 {
   "name": "insert-generator",
-  "version": "0.32.28",
+  "version": "0.32.29",
   "private": true,
   "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
@@ -25,7 +25,7 @@
     "@fontsource/bricolage-grotesque": "^5.3.1",
     "@fontsource/figtree": "^5.3.1",
     "@preact/signals": "^2.11.4",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "manifold-3d": "^3.5.4",
     "preact": "^11.3.0",
     "three": "^0.187.0"
