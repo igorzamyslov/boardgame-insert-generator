@@ -1,6 +1,6 @@
 {
   "name": "insert-generator",
-  "version": "0.32.51",
+  "version": "0.32.52",
   "private": true,
   "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
@@ -37,7 +37,7 @@
     "@types/node": "^26.6.12",
     "@types/three": "^0.188.0",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-prettier": "^10.3.0",
     "fast-check": "^4.11.1",
     "globals": "^17.15.1",
     "html-validate": "^11.30.0",
